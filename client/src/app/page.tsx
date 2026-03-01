@@ -1,13 +1,9 @@
 "use client";
 
-import { ProverbsCard } from "@/components/proverbs";
 import { WeatherCard } from "@/components/weather";
-import { AgentState } from "@/lib/types";
 import {
   useCoAgent,
-  useDefaultTool,
   useFrontendTool,
-  useHumanInTheLoop,
   useRenderToolCall,
 } from "@copilotkit/react-core";
 import { CopilotKitCSSProperties, CopilotSidebar } from "@copilotkit/react-ui";
@@ -42,10 +38,14 @@ export default function CopilotKitPage() {
         clickOutsideToClose={false}
         defaultOpen={true}
         labels={{
-          title: "Popup Assistant",
-          initial: "👋 Hi, there! You're chatting with an agent.",
+          title: "Style & Weather Orchestrator",
+          initial: "👋 Hi! I can check the weather and give you style advice for your events.",
         }}
         suggestions={[
+          {
+            title: "Outfit Advice",
+            message: "I have an outdoor wedding in Seattle this evening. What should I wear?",
+          },
           {
             title: "Generative UI",
             message: "Get the weather in San Francisco.",
@@ -53,19 +53,6 @@ export default function CopilotKitPage() {
           {
             title: "Frontend Tools",
             message: "Set the theme to green.",
-          },
-          {
-            title: "Write Agent State",
-            message: "Add a proverb about AI.",
-          },
-          {
-            title: "Update Agent State",
-            message:
-              "Please remove 1 random proverb from the list if there are any.",
-          },
-          {
-            title: "Read Agent State",
-            message: "What are the proverbs?",
           },
         ]}
       >
@@ -76,24 +63,42 @@ export default function CopilotKitPage() {
 }
 
 function YourMainContent({ themeColor }: { themeColor: string }) {
-  // 🪁 Shared State: https://docs.copilotkit.ai/adk/shared-state
-  const { state, setState } = useCoAgent<AgentState>({
+  // Bind to the backend agent and extract the shared state
+  const { state } = useCoAgent({
     name: "my_agent",
-    initialState: {
-      proverbs: [
-        "CopilotKit may be new, but its the best thing since sliced bread.",
-      ],
-    },
   });
 
   //🪁 Generative UI: https://docs.copilotkit.ai/adk/generative-ui
   useRenderToolCall(
     {
-      name: "get_weather",
-      description: "Get the weather for a given location.",
-      parameters: [{ name: "location", type: "string", required: true }],
-      render: ({ args, result }) => {
-        return <WeatherCard location={args.location} themeColor={themeColor} />;
+      name: "consult_weather_agent",
+      description: "Ask the weather specialist agent for a forecast.",
+      parameters: [
+        { name: "location", type: "string", required: true },
+        { name: "time", type: "string", required: true },
+      ],
+      render: ({ args, status, result }) => {
+        console.log("Weather Tool Status:", status, "Result:", result, "State:", state);
+        
+        // EXPERIMENT: Check if the data is available in the shared state!
+        // The backend agent saves it to state["latest_weather"] when it finishes.
+        const stateWeather = state?.latest_weather;
+        const hasWeatherState = stateWeather && stateWeather.location === args.location;
+        
+        // If we have a result from the tool OR we found the data in the shared state, mark complete
+        const isComplete = status === "complete" || hasWeatherState;
+        
+        // Prefer the official result, fallback to stringifying the state we found
+        const finalResult = result ? result : (hasWeatherState ? JSON.stringify(stateWeather) : undefined);
+
+        return (
+          <WeatherCard 
+            location={args.location} 
+            themeColor={themeColor} 
+            status={isComplete ? "complete" : "executing"} 
+            result={finalResult} 
+          />
+        );
       },
     },
     [themeColor],
@@ -102,9 +107,12 @@ function YourMainContent({ themeColor }: { themeColor: string }) {
   return (
     <div
       style={{ backgroundColor: themeColor }}
-      className="h-screen flex justify-center items-center flex-col transition-colors duration-300"
+      className="h-screen flex justify-center items-center flex-col transition-colors duration-300 p-8 text-center"
     >
-      <ProverbsCard state={state} setState={setState} />
+      <h1 className="text-4xl font-bold text-white mb-4">Multi-Agent Orchestrator</h1>
+      <p className="text-xl text-white/80 max-w-2xl">
+        This template demonstrates an Orchestrator pattern. The main Supervisor agent handles your requests and delegates tasks to specialized Weather and Style agents.
+      </p>
     </div>
   );
 }

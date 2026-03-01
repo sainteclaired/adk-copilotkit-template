@@ -9,4 +9,4 @@ cd "$SCRIPT_DIR/../app"
 uv sync
 
 # Run the agent entrypoint
-uv run python agent/main.py
+uv run python main.py

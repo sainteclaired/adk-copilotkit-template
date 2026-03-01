@@ -8,4 +8,4 @@ REM Ensure dependencies are present (safe to re-run; uv is fast when already syn
 uv sync || exit /b 1
 
 REM Run the agent entrypoint
-uv run python agent\main.py
+uv run python main.py

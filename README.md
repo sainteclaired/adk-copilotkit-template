@@ -1,126 +1,66 @@
-# CopilotKit <> ADK Starter
+# 🌤️ Weather-Style Multi-Agent Orchestrator
 
-This is a starter template for building AI agents using Google's [ADK](https://google.github.io/adk-docs/) and [CopilotKit](https://copilotkit.ai). It provides a modern Next.js application with an integrated investment analyst agent that can research stocks, analyze market data, and provide investment insights.
+A professional, extensible template for building multi-agent systems using **Google ADK**, **FastAPI**, and **CopilotKit**. This app demonstrates an "Orchestrator" pattern where a Supervisor agent coordinates a Weather specialist and a Style specialist to give you perfect outfit advice.
 
-## Prerequisites
+---
 
-- Node.js 18+
-- Python 3.12+
-- Google Makersuite API Key (for the ADK agent) (see https://makersuite.google.com/app/apikey)
-- Any of the following package managers:
-  - pnpm (recommended)
-  - npm
-  - yarn
-  - bun
+## ⚡ Quickstart (Under 5 Minutes)
 
-> **Note:** This repository ignores lock files (package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb) to avoid conflicts between different package managers. Each developer should generate their own lock file using their preferred package manager. After that, make sure to delete it from the .gitignore.
+| Step | Action | Command / Details |
+| :--- | :--- | :--- |
+| **1** | **Get Gemini API Key** | Get a free key from [Google AI Studio](https://aistudio.google.com/app/apikey) |
+| **2** | **Set Environment** | Create `app/.env` and add: `GOOGLE_API_KEY=your_key_here` |
+| **3** | **Install & Run** | `cd client && npm install && npm run dev` |
+| **4** | **Chat!** | Open [http://localhost:3000](http://localhost:3000) and ask: *"What should I wear to a wedding in Seattle tonight?"* |
 
-## Getting Started
+> **Windows Users:** You can also set the key in PowerShell: `$env:GOOGLE_API_KEY="your_key"`. The `npm run dev` command handles both Windows (`.bat`) and Linux/Mac (`.sh`) scripts automatically via a Node.js wrapper.
 
-1. Install dependencies using your preferred package manager:
-```bash
-# Using pnpm (recommended)
-pnpm install
+---
 
-# Using npm
-npm install
+## 🛠️ NPM Commands (Run from `/client`)
 
-# Using yarn
-yarn install
+| Command | Description |
+| :--- | :--- |
+| `npm run dev` | **Start Everything:** Boots the FastAPI backend and Next.js frontend in parallel. |
+| `npm run lint` | Runs ESLint to check for code quality and style issues. |
+| `npm run build` | Compiles the Next.js application for production. |
+| `npm run install:agent` | (Automatic) Sets up the Python virtual environment and `uv` dependencies. |
 
-# Using bun
-bun install
+---
+
+## 🏗️ Architecture Overview
+
+This project bridges the gap between a Jupyter notebook and a production-ready web app.
+
+### 1. Frontend: CopilotKit & Next.js
+The UI is built with **Next.js 15** and **[CopilotKit](https://docs.copilotkit.ai)**. CopilotKit provides the "Copilot" sidebar and handles the Generative UI (the Weather Card). It turns complex agent tool-calls into beautiful React components.
+
+### 2. Communication: AG-UI & SSE
+Communication between the browser and the FastAPI server is handled via **Server-Sent Events (SSE)**. 
+- The browser talks to a Next.js "Runtime" (`/api/copilotkit`).
+- Next.js acts as a proxy, opening an SSE stream to the FastAPI server using the **[AG-UI Protocol](https://github.com/google/ag-ui)**.
+- This allows the agent to "stream" its thinking process and tool results back to the UI in real-time without refreshing.
+
+### 3. Backend: Google ADK (Agent Development Kit)
+The "brains" of the app live in the `app/` folder, powered by **[Google ADK](https://github.com/google/adk)**.
+
+```mermaid
+graph TD
+    UI[Next.js + CopilotKit] -- SSE (AG-UI Protocol) --> API[FastAPI + ADK Agent]
+    API --> Supervisor[Supervisor Agent]
+    Supervisor -- Tool Call --> WeatherAgent[Weather Specialist]
+    Supervisor -- Tool Call --> StyleAgent[Style Specialist]
+    WeatherAgent --> OpenMeteo[Open-Meteo API]
+    StyleAgent --> Gemini[Gemini 2.5 Flash]
 ```
 
-2. Install Python dependencies for the ADK agent:
-```bash
-# Using pnpm
-pnpm install:agent
+- **Supervisor Agent:** Orchestrates the flow. It decides when to check the weather and when to ask for style advice.
+- **Specialist Agents:** Tiny, focused agents (Weather & Style) that handle one job perfectly.
+- **Tools:** Pure Python functions (like `fetch_weather`) that agents use to interact with the real world.
 
-# Using npm
-npm run install:agent
+---
 
-# Using yarn
-yarn install:agent
+## 🎓 Why this exists
+Most agent tutorials stop at the console. This template gives you a **functional frontend** and a **modular backend** so you can see how state, tools, and multiple agents interact in a real-world software environment. 
 
-# Using bun
-bun run install:agent
-```
-
-> **Note:** This will automatically setup a `.venv` (virtual environment) inside the `agent` directory.
->
-> To activate the virtual environment manually, you can run:
-> ```bash
-> source agent/.venv/bin/activate
-> ```
-
-
-3. Set up your Google API key:
-```bash
-export GOOGLE_API_KEY="your-google-api-key-here"
-```
-
-4. Start the development server:
-```bash
-# Using pnpm
-pnpm dev
-
-# Using npm
-npm run dev
-
-# Using yarn
-yarn dev
-
-# Using bun
-bun run dev
-```
-
-This will start both the UI and agent servers concurrently.
-
-## Available Scripts
-The following scripts can also be run using your preferred package manager:
-- `dev` - Starts both UI and agent servers in development mode
-- `dev:debug` - Starts development servers with debug logging enabled
-- `dev:ui` - Starts only the Next.js UI server
-- `dev:agent` - Starts only the ADK agent server
-- `build` - Builds the Next.js application for production
-- `start` - Starts the production server
-- `lint` - Runs ESLint for code linting
-- `install:agent` - Installs Python dependencies for the agent
-
-## Documentation
-
-The main UI component is in `src/app/page.tsx`. You can:
-- Modify the theme colors and styling
-- Add new frontend actions
-- Customize the CopilotKit sidebar appearance
-
-## 📚 Documentation
-
-- [ADK Documentation](https://google.github.io/adk-docs/) - Learn more about the ADK and its features
-- [CopilotKit Documentation](https://docs.copilotkit.ai) - Explore CopilotKit's capabilities
-- [Next.js Documentation](https://nextjs.org/docs) - Learn about Next.js features and API
-
-
-## Contributing
-
-Feel free to submit issues and enhancement requests! This starter is designed to be easily extensible.
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## Troubleshooting
-
-### Agent Connection Issues
-If you see "I'm having trouble connecting to my tools", make sure:
-1. The ADK agent is running on port 8000
-2. Your Google API key is set correctly
-3. Both servers started successfully
-
-### Python Dependencies
-If you encounter Python import errors:
-```bash
-cd agent
-pip install -r requirements.txt
-```
+**Happy Hacking!** 🚀

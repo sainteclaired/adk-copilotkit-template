@@ -1,7 +1,7 @@
 [project]
-name = "proverbs-agent"
+name = "weather-style-agent"
 version = "0.1.0"
-description = "ADK Proverbs Agent with shared state"
+description = "Multi-agent orchestration template for Weather and Styling"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi",
@@ -10,5 +10,7 @@ dependencies = [
     "pydantic",
     "google-adk",
     "google-genai",
-    "ag-ui-adk",
+    "ag-ui-adk>=0.5.0",
+    "httpx>=0.28.1",
+    "ag-ui-protocol>=0.1.13",
 ]
