@@ -1,0 +1,902 @@
+[
+  {
+    "id": "trend:0",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for play events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "play",
+    "season": "Spring",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:1",
+    "trend_name": "Metallic Textures",
+    "description": "Currently, Metallic Textures is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Winter",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:2",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Summer",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:3",
+    "trend_name": "Sustainable Fabrics",
+    "description": "Currently, Sustainable Fabrics is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:4",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for play events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "play",
+    "season": "Summer",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:5",
+    "trend_name": "Velvet Everything",
+    "description": "Currently, Velvet Everything is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Winter",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:6",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for business formal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "business formal",
+    "season": "Autumn",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:7",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Spring",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:8",
+    "trend_name": "Bold Floral Prints",
+    "description": "Currently, Bold Floral Prints is very popular for business formal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "business formal",
+    "season": "Summer",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:9",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:10",
+    "trend_name": "Metallic Textures",
+    "description": "Currently, Metallic Textures is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "All Season",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:11",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Summer",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:12",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Winter",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:13",
+    "trend_name": "Statement Sleeves",
+    "description": "Currently, Statement Sleeves is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:14",
+    "trend_name": "Earth Tones",
+    "description": "Currently, Earth Tones is very popular for play events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "play",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:15",
+    "trend_name": "Metallic Textures",
+    "description": "Currently, Metallic Textures is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Autumn",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:16",
+    "trend_name": "Minimalist 90s Style",
+    "description": "Currently, Minimalist 90s Style is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Winter",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:17",
+    "trend_name": "Neon Accents",
+    "description": "Currently, Neon Accents is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Summer",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:18",
+    "trend_name": "Bold Floral Prints",
+    "description": "Currently, Bold Floral Prints is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Winter",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:19",
+    "trend_name": "Earth Tones",
+    "description": "Currently, Earth Tones is very popular for business formal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "business formal",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:20",
+    "trend_name": "Pastel Power Suits",
+    "description": "Currently, Pastel Power Suits is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "All Season",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:21",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Autumn",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:22",
+    "trend_name": "Oversized Blazers",
+    "description": "Currently, Oversized Blazers is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:23",
+    "trend_name": "Leather Accents",
+    "description": "Currently, Leather Accents is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Summer",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:24",
+    "trend_name": "Earth Tones",
+    "description": "Currently, Earth Tones is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:25",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:26",
+    "trend_name": "Neon Accents",
+    "description": "Currently, Neon Accents is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:27",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Autumn",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:28",
+    "trend_name": "Statement Sleeves",
+    "description": "Currently, Statement Sleeves is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Autumn",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:29",
+    "trend_name": "Earth Tones",
+    "description": "Currently, Earth Tones is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:30",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "Autumn",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:31",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "Summer",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:32",
+    "trend_name": "Minimalist 90s Style",
+    "description": "Currently, Minimalist 90s Style is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Winter",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:33",
+    "trend_name": "Bold Floral Prints",
+    "description": "Currently, Bold Floral Prints is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:34",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Spring",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:35",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Winter",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:36",
+    "trend_name": "Velvet Everything",
+    "description": "Currently, Velvet Everything is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:37",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "Autumn",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:38",
+    "trend_name": "Oversized Blazers",
+    "description": "Currently, Oversized Blazers is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Autumn",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:39",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "Spring",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:40",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for play events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "play",
+    "season": "Spring",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:41",
+    "trend_name": "Monochrome Tailoring",
+    "description": "Currently, Monochrome Tailoring is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Autumn",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:42",
+    "trend_name": "Statement Sleeves",
+    "description": "Currently, Statement Sleeves is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Winter",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:43",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "Winter",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:44",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "Spring",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:45",
+    "trend_name": "Monochrome Tailoring",
+    "description": "Currently, Monochrome Tailoring is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Spring",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:46",
+    "trend_name": "Athleisure Luxe",
+    "description": "Currently, Athleisure Luxe is very popular for business formal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "business formal",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:47",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Summer",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:48",
+    "trend_name": "Neon Accents",
+    "description": "Currently, Neon Accents is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "Spring",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:49",
+    "trend_name": "Leather Accents",
+    "description": "Currently, Leather Accents is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "Spring",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:50",
+    "trend_name": "Neon Accents",
+    "description": "Currently, Neon Accents is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Spring",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:51",
+    "trend_name": "Statement Sleeves",
+    "description": "Currently, Statement Sleeves is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Autumn",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:52",
+    "trend_name": "Bold Floral Prints",
+    "description": "Currently, Bold Floral Prints is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Summer",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:53",
+    "trend_name": "Monochrome Tailoring",
+    "description": "Currently, Monochrome Tailoring is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Autumn",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:54",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:55",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "All Season",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:56",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Summer",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:57",
+    "trend_name": "Neon Accents",
+    "description": "Currently, Neon Accents is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Autumn",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:58",
+    "trend_name": "Neon Accents",
+    "description": "Currently, Neon Accents is very popular for business formal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "business formal",
+    "season": "All Season",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:59",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Spring",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:60",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Autumn",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:61",
+    "trend_name": "Sustainable Fabrics",
+    "description": "Currently, Sustainable Fabrics is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Spring",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:62",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for play events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "play",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:63",
+    "trend_name": "Monochrome Tailoring",
+    "description": "Currently, Monochrome Tailoring is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Winter",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:64",
+    "trend_name": "Sustainable Fabrics",
+    "description": "Currently, Sustainable Fabrics is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Spring",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:65",
+    "trend_name": "Velvet Everything",
+    "description": "Currently, Velvet Everything is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:66",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "Summer",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:67",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Spring",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:68",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "All Season",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:69",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Spring",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:70",
+    "trend_name": "Earth Tones",
+    "description": "Currently, Earth Tones is very popular for play events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "play",
+    "season": "Autumn",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:71",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "All Season",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:72",
+    "trend_name": "Velvet Everything",
+    "description": "Currently, Velvet Everything is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "All Season",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:73",
+    "trend_name": "Metallic Textures",
+    "description": "Currently, Metallic Textures is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Winter",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:74",
+    "trend_name": "Oversized Blazers",
+    "description": "Currently, Oversized Blazers is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Autumn",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:75",
+    "trend_name": "Sustainable Fabrics",
+    "description": "Currently, Sustainable Fabrics is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Winter",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:76",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:77",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:78",
+    "trend_name": "Gothic Glamour",
+    "description": "Currently, Gothic Glamour is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Spring",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:79",
+    "trend_name": "Statement Sleeves",
+    "description": "Currently, Statement Sleeves is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:80",
+    "trend_name": "Sequin Drip",
+    "description": "Currently, Sequin Drip is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Autumn",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:81",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:82",
+    "trend_name": "Bohemian Rhapsody",
+    "description": "Currently, Bohemian Rhapsody is very popular for business formal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "business formal",
+    "season": "All Season",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:83",
+    "trend_name": "Athleisure Luxe",
+    "description": "Currently, Athleisure Luxe is very popular for date night events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "date night",
+    "season": "Spring",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:84",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Winter",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:85",
+    "trend_name": "Sheer Layering",
+    "description": "Currently, Sheer Layering is very popular for symphony events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "symphony",
+    "season": "Winter",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:86",
+    "trend_name": "Monochrome Tailoring",
+    "description": "Currently, Monochrome Tailoring is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "Winter",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:87",
+    "trend_name": "Bold Floral Prints",
+    "description": "Currently, Bold Floral Prints is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "All Season",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:88",
+    "trend_name": "Metallic Textures",
+    "description": "Currently, Metallic Textures is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Summer",
+    "vibe": "Trendy",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:89",
+    "trend_name": "Monochrome Tailoring",
+    "description": "Currently, Monochrome Tailoring is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "All Season",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:90",
+    "trend_name": "Leather Accents",
+    "description": "Currently, Leather Accents is very popular for casual brunch events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "casual brunch",
+    "season": "Spring",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:91",
+    "trend_name": "Bold Floral Prints",
+    "description": "Currently, Bold Floral Prints is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:92",
+    "trend_name": "Sustainable Fabrics",
+    "description": "Currently, Sustainable Fabrics is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Summer",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:93",
+    "trend_name": "Leather Accents",
+    "description": "Currently, Leather Accents is very popular for wedding events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding",
+    "season": "All Season",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:94",
+    "trend_name": "Utility Chic",
+    "description": "Currently, Utility Chic is very popular for art gallery opening events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "art gallery opening",
+    "season": "Spring",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:95",
+    "trend_name": "Velvet Everything",
+    "description": "Currently, Velvet Everything is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Summer",
+    "vibe": "Sophisticated",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:96",
+    "trend_name": "Preppy Prep",
+    "description": "Currently, Preppy Prep is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Spring",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:97",
+    "trend_name": "Sustainable Fabrics",
+    "description": "Currently, Sustainable Fabrics is very popular for cocktail party events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "cocktail party",
+    "season": "Spring",
+    "vibe": "Avant-garde",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:98",
+    "trend_name": "Vintage-Inspired Accessories",
+    "description": "Currently, Vintage-Inspired Accessories is very popular for gala events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "gala",
+    "season": "Summer",
+    "vibe": "Playful",
+    "last_updated": "2026-03-02"
+  },
+  {
+    "id": "trend:99",
+    "trend_name": "Sheer Layering",
+    "description": "Currently, Sheer Layering is very popular for wedding rehearsal events. It emphasizes comfort without sacrificing elegance.",
+    "event_type": "wedding rehearsal",
+    "season": "Winter",
+    "vibe": "Classic",
+    "last_updated": "2026-03-02"
+  }
+]

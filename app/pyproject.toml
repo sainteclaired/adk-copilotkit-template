@@ -13,4 +13,6 @@ dependencies = [
     "ag-ui-adk>=0.5.0",
     "httpx>=0.28.1",
     "ag-ui-protocol>=0.1.13",
+    "fastmcp>=3.0.2",
+    "surrealdb>=2.0.0a1"
 ]

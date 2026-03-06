@@ -9,11 +9,15 @@ async def fetch_weather(location: str, date: str) -> Dict[str, Any]:
     """
     try:
         # 1. Geocode the location
+        # Sanitize: Open-Meteo geocoding works best with just city names, 
+        # commas (like "San Diego, CA") often cause zero results.
+        search_name = location.split(',')[0].strip()
+        
         geocode_url = "https://geocoding-api.open-meteo.com/v1/search"
         async with httpx.AsyncClient() as client:
             geo_response = await client.get(
                 geocode_url, 
-                params={"name": location, "count": 1, "language": "en", "format": "json"}
+                params={"name": search_name, "count": 1, "language": "en", "format": "json"}
             )
             geo_response.raise_for_status()
             geo_data = geo_response.json()

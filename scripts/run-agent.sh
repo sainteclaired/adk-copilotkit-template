@@ -5,7 +5,8 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR/../app"
 
-# Ensure dependencies are present (safe to re-run; uv is fast when already synced)
+# Ensure dependencies are present
+echo "📦 Syncing Python dependencies..."
 uv sync
 
 # Run the agent entrypoint

@@ -1,6 +1,6 @@
 # 🌤️ Weather-Style Multi-Agent Orchestrator
 
-A professional, extensible template for building multi-agent systems using **Google ADK**, **FastAPI**, and **CopilotKit**. This app demonstrates an "Orchestrator" pattern where a Supervisor agent coordinates a Weather specialist and a Style specialist to give you perfect outfit advice.
+A professional, extensible template for building multi-agent systems using **Google ADK**, **FastAPI**, **CopilotKit**, **SurrealDB**, and **MCP**. This app demonstrates an "Orchestrator" pattern where a Supervisor agent coordinates specialist agents and local tools to give perfect fashion advice.
 
 ---
 
@@ -9,11 +9,45 @@ A professional, extensible template for building multi-agent systems using **Goo
 | Step | Action | Command / Details |
 | :--- | :--- | :--- |
 | **1** | **Get Gemini API Key** | Get a free key from [Google AI Studio](https://aistudio.google.com/app/apikey) |
-| **2** | **Set Environment** | Create `app/.env` and add: `GOOGLE_API_KEY=your_key_here` |
-| **3** | **Install & Run** | `cd client && npm install && npm run dev` |
-| **4** | **Chat!** | Open [http://localhost:3000](http://localhost:3000) and ask: *"What should I wear to a wedding in Seattle tonight?"* |
+| **2** | **Set Environment** | Copy `app/.env.template` to `app/.env` and add your `GOOGLE_API_KEY`. |
+| **3** | **SurrealDB (Optional)** | Add `SURREAL_URL`, `USER`, `PASS` to `.env` if using a real DB. (Mock data included!) |
+| **4** | **Install & Run** | `cd client && npm install && npm run dev` |
+| **5** | **Chat!** | Open [http://localhost:3000](http://localhost:3000) and ask: *"What should I wear to a cocktail party in San Diego tonight?"* |
 
-> **Windows Users:** You can also set the key in PowerShell: `$env:GOOGLE_API_KEY="your_key"`. The `npm run dev` command handles both Windows (`.bat`) and Linux/Mac (`.sh`) scripts automatically via a Node.js wrapper.
+### 🪟 Windows Tips
+- **Environment:** Set keys in PowerShell: `$env:GOOGLE_API_KEY="your_key"`.
+- **Scripts:** `npm run dev` is cross-platform via a Node.js wrapper.
+- **Python:** Ensure `python` is in your PATH. The project uses `uv` for isolated dependency management.
+
+---
+
+## 🏗️ Architecture Overview
+
+This template demonstrates how to build a **Compound Agentic System** where data flows between multiple specialized units.
+
+### 1. The Multi-Agent Handoff
+```mermaid
+graph TD
+    UI[Next.js + CopilotKit] -- SSE (AG-UI Protocol) --> API[FastAPI + ADK Agent]
+    API --> Supervisor[Supervisor Agent]
+    Supervisor -- Tool Call --> WeatherAgent[Weather Specialist]
+    Supervisor -- Tool Call --> Database[FashionDatabase MCP Server]
+    Database --> SurrealDB[(SurrealDB)]
+    Supervisor -- Synthesis --> StyleAgent[Style Specialist]
+    StyleAgent --> Gemini[Gemini 2.5 Flash]
+```
+
+### 2. Local MCP (Model Context Protocol) Discovery
+The project uses an **Embedded MCP Server** (`app/tools/db_server.py`) powered by **FastMCP**.
+- **The Handshake:** On startup, the Supervisor Agent launches the MCP server as a local subprocess. They communicate via JSON-RPC over `stdio`.
+- **Auto-Discovery:** The Agent automatically "discovers" every function in `db_server.py` that is marked with the `@mcp.tool()` decorator.
+- **Semantic Abstraction:** The Agent is **not** allowed to write raw SurrealQL. Instead, it uses high-level "Semantic Tools" (like `get_trends_for_event`). This makes the system more secure, easier to test, and resilient to LLM "hallucinations."
+
+### 3. Communication: AG-UI & SSE
+Communication between the browser and FastAPI is handled via a **nested SSE (Server-Sent Events) relay**. 
+- **Browser ↔ Next.js:** The browser connects to `/api/copilotkit`.
+- **Next.js ↔ FastAPI:** Next.js proxies the request using the **AG-UI Protocol**. 
+- **Streaming:** This allows the Supervisor to stream its "thoughts" and intermediate tool results (like the Weather Card) back to the UI in real-time.
 
 ---
 
@@ -22,45 +56,61 @@ A professional, extensible template for building multi-agent systems using **Goo
 | Command | Description |
 | :--- | :--- |
 | `npm run dev` | **Start Everything:** Boots the FastAPI backend and Next.js frontend in parallel. |
+| `npm run seed:db` | Pushes the synthetic fashion trends from `/app/seed-data` to your live SurrealDB. |
 | `npm run lint` | Runs ESLint to check for code quality and style issues. |
 | `npm run build` | Compiles the Next.js application for production. |
-| `npm run install:agent` | (Automatic) Sets up the Python virtual environment and `uv` dependencies. |
 
 ---
 
-## 🏗️ Architecture Overview
+## 🗄️ Database Setup (SurrealDB)
 
-This project bridges the gap between a Jupyter notebook and a production-ready web app.
+This project uses **SurrealDB** to store fashion trends. You have two ways to get up and running:
 
-### 1. Frontend: CopilotKit & Next.js
-The UI is built with **Next.js 15** and **[CopilotKit](https://docs.copilotkit.ai)**. CopilotKit provides the "Copilot" sidebar and handles the Generative UI (the Weather Card). It turns complex agent tool-calls into beautiful React components.
+### Option A: SurrealDB Cloud (Recommended)
+1.  Sign up for a free instance at [surrealdb.com/cloud](https://surrealdb.com/cloud).
+2.  Create a **Namespace** (e.g., `jupyhealth`) and a **Database** (e.g., `main`).
+3.  Add your credentials to `app/.env`.
 
-### 2. Communication: AG-UI & SSE
-Communication between the browser and the FastAPI server is handled via **Server-Sent Events (SSE)**. 
-- The browser talks to a Next.js "Runtime" (`/api/copilotkit`).
-- Next.js acts as a proxy, opening an SSE stream to the FastAPI server using the **[AG-UI Protocol](https://github.com/google/ag-ui)**.
-- This allows the agent to "stream" its thinking process and tool results back to the UI in real-time without refreshing.
-
-### 3. Backend: Google ADK (Agent Development Kit)
-The "brains" of the app live in the `app/` folder, powered by **[Google ADK](https://github.com/google/adk)**.
-
-```mermaid
-graph TD
-    UI[Next.js + CopilotKit] -- SSE (AG-UI Protocol) --> API[FastAPI + ADK Agent]
-    API --> Supervisor[Supervisor Agent]
-    Supervisor -- Tool Call --> WeatherAgent[Weather Specialist]
-    Supervisor -- Tool Call --> StyleAgent[Style Specialist]
-    WeatherAgent --> OpenMeteo[Open-Meteo API]
-    StyleAgent --> Gemini[Gemini 2.5 Flash]
+### Option B: Local Docker (SurrealDB 3.0)
+If you have Docker installed, run the following command to start a local instance:
+```bash
+docker run --pull always -p 8000:8000 surrealdb/surrealdb:latest start --user root --pass root
 ```
 
-- **Supervisor Agent:** Orchestrates the flow. It decides when to check the weather and when to ask for style advice.
-- **Specialist Agents:** Tiny, focused agents (Weather & Style) that handle one job perfectly.
-- **Tools:** Pure Python functions (like `fetch_weather`) that agents use to interact with the real world.
+### Creating a dedicated Agent User
+To create a non-root user for this application (as seen in our `.env`), run this SurrealQL command in your SurrealDB console:
+```sql
+-- Replace 'agentuser' and 'your_password' with your desired values
+DEFINE USER agentuser ON NAMESPACE PASSWORD 'your_password' ROLES OWNER;
+```
+
+> **Note:** Once your database is running and configured in `.env`, run `npm run seed:db` from the `client/` folder to populate it with trends!
+
+---
+
+## ⚙️ Customization Guide
+
+### How to add a new Tool to the Database
+Want to give the Agent a new database power? It's as easy as adding a Python function:
+1.  Open `app/tools/db_server.py`.
+2.  Add a new function with the decorator:
+    ```python
+    @mcp.tool()
+    async def find_venue_dress_code(venue_name: str) -> str:
+        # Your SurrealDB logic here...
+        return "Formal"
+    ```
+3.  The Supervisor Agent will automatically see this tool on the next restart!
+
+### How to rename the Agent
+To change the agent's name from `"my_agent"`, you must update it in three places:
+1.  **Next.js Route**: `client/src/app/api/copilotkit/route.ts`
+2.  **Root Layout**: `client/src/app/layout.tsx`
+3.  **Main Page Hook**: `client/src/app/page.tsx`
 
 ---
 
 ## 🎓 Why this exists
-Most agent tutorials stop at the console. This template gives you a **functional frontend** and a **modular backend** so you can see how state, tools, and multiple agents interact in a real-world software environment. 
+Most agent tutorials stop at the console or a Jupyter notebook. This template provides a **functional frontend**, a **modular backend**, and **secure database integration** so you can see how real-world agentic software is architected.
 
 **Happy Hacking!** 🚀

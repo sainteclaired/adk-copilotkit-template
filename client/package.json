@@ -11,6 +11,7 @@
     "start": "next start",
     "lint": "eslint .",
     "install:agent": "node ../scripts/setup-agent.js",
+    "seed:db": "cd ../app && uv run python seed-data/push_to_surreal.py",
     "postinstall": "npm run install:agent"
   },
   "dependencies": {
